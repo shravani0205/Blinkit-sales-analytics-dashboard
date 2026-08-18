@@ -37,29 +37,6 @@ The objective of this project is to transform sales data into an interactive das
 
 **Excel | Power BI | Power Query | Data Cleaning | Data Transformation | Data Analysis | KPI Analysis | Data Visualization | Dashboard Development**
 
-## 📁 Repository Structure
-
-```text
-blinkit-sales-analytics-dashboard/
-│
-├── README.md
-│
-├── dashboard/
-│   └── Blinkit_Sales_Dashboard.pbix
-│
-├── dataset/
-│   └── blinkit_sales_data.xlsx
-│
-└── screenshots/
-    └── dashboard_overview.png
-```
-
-## 🚀 How to Use
-
-1. Download the `.pbix` file from the `dashboard` folder.
-2. Open it using **Microsoft Power BI Desktop**.
-3. If required, update the dataset connection.
-4. Use the available filters and slicers to explore the dashboard.
 
 ## 💡 Project Outcome
 
