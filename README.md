@@ -4,7 +4,7 @@ An interactive **Sales Analytics Dashboard** developed using **Microsoft Excel, 
 
 ## 📊 Dashboard Preview
 
-![Blinkit Sales Dashboard](screenshots/dashboard_overview.png)
+![Blinkit Sales Dashboard]("Blinkit Sales Dashboard.png")
 
 ## 🎯 Project Objective
 
